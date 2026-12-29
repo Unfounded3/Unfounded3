@@ -1,6 +1,6 @@
 # Hi, I'm Sai Lalit
 
-I'm a Computer Science student at **Virginia Tech** (College of Engineering, Class of 2028) and an undergraduate researcher in the **VTURCS** lab. I'm interested in **applied AI**, **systems & infrastructure**, and **data-driven product engineering**, and I enjoy building projects end to end.
+I'm a Computer Science student with a **Mathematics minor** at **Virginia Tech** (College of Engineering, Class of 2028 · GPA: 3.8/4.0) and an undergraduate researcher in the **VTURCS** lab. I'm interested in **applied AI**, **systems & infrastructure**, and **data-driven product engineering**, and I enjoy building projects end to end.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-unfounded3.github.io-0f172a?style=flat-square&logo=githubpages&logoColor=white)](https://unfounded3.github.io/Portfolio/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-sai--lalit--chandra-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sai-lalit-chandra/)
