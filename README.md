@@ -9,7 +9,7 @@ I'm a Computer Science student with a **Mathematics minor** at **Virginia Tech**
 
 ### Current Research
 - **Undergraduate Researcher — VTURCS Lab, Virginia Tech** *(Sep 2026 – Present)*
-  Investigating whether semantic representations match students to research opportunities more effectively than conventional keyword search, and building an experimental search artifact to evaluate matching efficacy against baselines.
+  Benchmarking **BM25**, semantic search (**MiniLM**), and **hybrid retrieval** across VT research listings and synthetic student profiles. Built an experimental retrieval prototype to evaluate matching efficacy and **presented findings on semantic vs. keyword search at the VT Research Symposium (Dec 2026)**.
 
 ### Featured Projects
 - **[HokieLens (`rohaktiwari/vthax14`)](https://github.com/rohaktiwari/vthax14)** — *VTHacks 14* · [Live Site](https://hokielens.courses)
@@ -26,8 +26,8 @@ I'm a Computer Science student with a **Mathematics minor** at **Virginia Tech**
 - **Drone Simulation Intern — Brahmastra** *(Summer 2023)* — Ran flight-path simulations optimizing battery life and payload delivery speed across varying conditions.
 
 ### Tech Stack
-- **Languages:** Python, Java, C++, TypeScript, JavaScript, HTML, CSS, SQL (MySQL), MATLAB
-- **Frameworks & Tools:** React, Vite, Tailwind CSS, Node.js, Express, Streamlit, Git, Arduino, SOLIDWORKS
+- **Languages:** Python, Java, C, C++, TypeScript, JavaScript, HTML, CSS, Bash, SQL (MySQL), MATLAB
+- **Frameworks & Tools:** React, Vite, Tailwind CSS, FastAPI, Node.js, Express, Streamlit, MiniLM, Docker, Linux, Git, Arduino, SOLIDWORKS
 - **Focus Areas:** Applied AI / LLM integrations, semantic search, data analysis & visualization, systems & infrastructure
 
 ---
