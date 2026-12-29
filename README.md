@@ -14,8 +14,8 @@ I'm a Computer Science student with a **Mathematics minor** at **Virginia Tech**
 ### Featured Projects
 - **[HokieLens (`VTHax14`)](https://github.com/Unfounded3/VTHax14)** — *VTHacks 14*
   Responsive web app helping Virginia Tech students search course sections, build schedules, visualize walking gaps, and evaluate academic and logistical risk. *(TypeScript, React, Vite, Tailwind CSS)*
-- **[ReviewFinder (`restaurant-summarizer`)](https://github.com/Unfounded3/restaurant-summarizer)** — *VTHacks 13*
-  Manifest V3 Chrome extension and Express backend that aggregates and summarizes restaurant reviews from Yelp, Reddit, and web search using Google Gemini and SerpApi. *(JavaScript, Node.js, Express, Gemini API)*
+- **[ReviewFinder (`restaurant-summarizer`)](https://github.com/Unfounded3/restaurant-summarizer)** — *VTHacks 13 · Rebuilt v2*
+  Manifest V3 Chrome extension and Express backend comparing nearby restaurants side-by-side using Google Maps reviews (SerpAPI) and structured Gemini JSON (`@google/genai`), with grounded factual metadata, TTL caching, safe DOM rendering, and a redesigned UI. *(JavaScript, Node.js, Express, Gemini API, SerpAPI)*
 - **[Personal Portfolio](https://github.com/Unfounded3/Portfolio)** — [Live Site](https://unfounded3.github.io/Portfolio/)
   Responsive personal portfolio site built from scratch with HTML, CSS, and JavaScript featuring light and dark modes.
 
