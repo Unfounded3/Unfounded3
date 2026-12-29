@@ -12,8 +12,8 @@ I'm a Computer Science student with a **Mathematics minor** at **Virginia Tech**
   Investigating whether semantic representations match students to research opportunities more effectively than conventional keyword search, and building an experimental search artifact to evaluate matching efficacy against baselines.
 
 ### Featured Projects
-- **[HokieLens (`VTHax14`)](https://github.com/Unfounded3/VTHax14)** — *VTHacks 14*
-  Responsive web app helping Virginia Tech students search course sections, build schedules, visualize walking gaps, and evaluate academic and logistical risk. *(TypeScript, React, Vite, Tailwind CSS)*
+- **[HokieLens (`rohaktiwari/vthax14`)](https://github.com/rohaktiwari/vthax14)** — *VTHacks 14* · [Live Site](https://hokielens.courses)
+  Responsive web app helping Virginia Tech students search course sections, build schedules, visualize walking gaps, and evaluate academic and logistical risk. *(TypeScript, React, Vite, Tailwind CSS, Vitest, Playwright)*
 - **[ReviewFinder (`restaurant-summarizer`)](https://github.com/Unfounded3/restaurant-summarizer)** — *VTHacks 13 · Rebuilt v2*
   Manifest V3 Chrome extension and Express backend comparing nearby restaurants side-by-side using Google Maps reviews (SerpAPI) and structured Gemini JSON (`@google/genai`), with grounded factual metadata, TTL caching, safe DOM rendering, and a redesigned UI. *(JavaScript, Node.js, Express, Gemini API, SerpAPI)*
 - **[Personal Portfolio](https://github.com/Unfounded3/Portfolio)** — [Live Site](https://unfounded3.github.io/Portfolio/)
