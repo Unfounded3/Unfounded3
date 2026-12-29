@@ -1,0 +1,35 @@
+# Hi, I'm Sai Lalit
+
+I'm a Computer Science student at **Virginia Tech** (College of Engineering, Class of 2028) and an undergraduate researcher in the **VTURCS** lab. I'm interested in **applied AI**, **systems & infrastructure**, and **data-driven product engineering**, and I enjoy building projects end to end.
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-unfounded3.github.io-0f172a?style=flat-square&logo=githubpages&logoColor=white)](https://unfounded3.github.io/Portfolio/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-sai--lalit--chandra-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sai-lalit-chandra/)
+
+---
+
+### Current Research
+- **Undergraduate Researcher — VTURCS Lab, Virginia Tech** *(Sep 2026 – Present)*
+  Investigating whether semantic representations match students to research opportunities more effectively than conventional keyword search, and building an experimental search artifact to evaluate matching efficacy against baselines.
+
+### Featured Projects
+- **[HokieLens (`VTHax14`)](https://github.com/Unfounded3/VTHax14)** — *VTHacks 14*
+  Responsive web app helping Virginia Tech students search course sections, build schedules, visualize walking gaps, and evaluate academic and logistical risk. *(TypeScript, React, Vite, Tailwind CSS)*
+- **[ReviewFinder (`restaurant-summarizer`)](https://github.com/Unfounded3/restaurant-summarizer)** — *VTHacks 13*
+  Manifest V3 Chrome extension and Express backend that aggregates and summarizes restaurant reviews from Yelp, Reddit, and web search using Google Gemini and SerpApi. *(JavaScript, Node.js, Express, Gemini API)*
+- **[Personal Portfolio](https://github.com/Unfounded3/Portfolio)** — [Live Site](https://unfounded3.github.io/Portfolio/)
+  Responsive personal portfolio site built from scratch with HTML, CSS, and JavaScript featuring light and dark modes.
+
+### Other Highlights
+- **Ultrasonic Heart Rate Monitor** — Wearable monitor built on Arduino Mega with C++ signal-processing noise filtering and LED feedback, validated against an Apple Watch Series 10.
+- **NMEIS Assistant** — Conversational AI school-info chatbot built with Python, Streamlit, and the Gemini API (private repository).
+- **Linux Home Server** — Self-hosted server running ZFS, SMB, Plex, and Nextcloud.
+- **Drone Simulation Intern — Brahmastra** *(Summer 2023)* — Ran flight-path simulations optimizing battery life and payload delivery speed across varying conditions.
+
+### Tech Stack
+- **Languages:** Python, Java, C++, TypeScript, JavaScript, HTML, CSS, SQL (MySQL), MATLAB
+- **Frameworks & Tools:** React, Vite, Tailwind CSS, Node.js, Express, Streamlit, Git, Arduino, SOLIDWORKS
+- **Focus Areas:** Applied AI / LLM integrations, semantic search, data analysis & visualization, systems & infrastructure
+
+---
+
+*Always happy to connect about internships, research, and software engineering opportunities.*
